@@ -88,7 +88,10 @@ An AI agent connected via `gnomcp` can discover its exact live permissions and r
 
 ## Live `onyx-1` Deployment Links (Verified On-Chain)
 
-All four packages and ten live demonstration transactions (3-level delegation tree, allowed transfer, live blocked prompt-injection drain, cross-realm `ward_bounty` settlement, and cascading DFS revoke) are live on Gno.land **`onyx-1`** (`Blocks 1499163–1499212`):
+- **Demo Video (2m 43s HD Walkthrough)**: https://youtu.be/wd22Kf_vLD0
+- **DoraHacks Gnome Tavern Submission**: https://dorahacks.io/build/52452
+
+All four packages and ten live demonstration transactions (3-level delegation tree, allowed transfer, live blocked prompt-injection drain, cross-realm `ward_bounty` settlement, and cascading DFS revoke) are live on Gno.land **`onyx-1`** (`Blocks 1499163–1499289`):
 
 - **Ward Operations Console**: https://onyx.testnets.gno.land/r/g19qemss87e5mw20naq3734fk2uhh2vws9wkvxzt/ward
 - **Live Vault #1 Delegation Tree, Gauges & Forensic Audit**: https://onyx.testnets.gno.land/r/g19qemss87e5mw20naq3734fk2uhh2vws9wkvxzt/ward:vault/1
@@ -109,6 +112,7 @@ All four packages and ten live demonstration transactions (3-level delegation tr
 | **Live Prompt-Injection Drain Blocked** (`1,000,000 > 40,000 ugnot`) | `1499209` | `ExecutionBlocked (BLOCKED_PER_TX)` | `PM2HmMYpagM0lLV7UbFb5n1YTuFUkphst52eEZufPd0=` |
 | **Live Cross-Realm `ward_bounty` Settlement** (`60,000 ugnot`) | `1499211` | `FirewallApproved` + `TaskPaid` | `6nmbLrP32z9QW9x474Avn4c9GvQiesG1wsnDIvFOAjU=` |
 | **1-Click Cascading DFS Revoke** (Cap `#4`) | `1499212` | `CapabilitySubtreeRevoked` | `iZgiYYopihkP1P2RU4jSF9rRajP2M6/fvaDLDsSM16o=` |
+| **Live Cross-Realm `ward_bounty` Over-Limit Block** (`200,000 > 100,000 ugnot`) | `1499289` | `ExecutionBlocked (BLOCKED_PER_TX)` | `QuSRpg0jP9mIaHg7Deb7+k1viP2u8ujPHLVRnN9jSoU=` |
 
 ---
 
